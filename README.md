@@ -1,4 +1,4 @@
-### Chenyang Li, MD MA
+### Chenyang Li, MD, MA
 
 Research scientist at **Columbia University**, working where statistics, clinical data and LLMs meet.
 I like correct numbers, robust estimators, and fixing bugs in the libraries everyone depends on.
