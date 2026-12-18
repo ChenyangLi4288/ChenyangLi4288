@@ -30,7 +30,7 @@ I like correct numbers, robust estimators, and fixing bugs in the libraries ever
 - [PHReg default status when rows with missing values are dropped](https://github.com/statsmodels/statsmodels/pull/12187)
 - [GLMGam PIRLS convergence](https://github.com/statsmodels/statsmodels/pull/12147) and [GAM penalty derivatives](https://github.com/statsmodels/statsmodels/pull/12186)
 
-**[promptfoo](https://github.com/promptfoo/promptfoo)**: security
+**[promptfoo](https://github.com/promptfoo/promptfoo)** (OpenAI): security
 - Stop logging [AWS credentials in the SageMaker provider](https://github.com/promptfoo/promptfoo/pull/12353) and [raw HTTP headers](https://github.com/promptfoo/promptfoo/pull/12352)
 
 **[CVE Services](https://github.com/CVEProject/cve-services)**: [field projections in `getFilteredCveId`](https://github.com/CVEProject/cve-services/pull/1916) to cut query load
