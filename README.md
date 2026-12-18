@@ -6,7 +6,7 @@ I like correct numbers, robust estimators, and fixing bugs in the libraries ever
 - **Statistical software**: contributor to [statsmodels](https://github.com/statsmodels/statsmodels), mostly GEE and GAM
 - **LLM systems**: retrieval and evaluation, LLM inference, AI-agent security
 - **Clinical informatics**: de-identification, adverse-event detection from clinical notes, patient-safety analytics
-- **Languages**: Python, C++, TypeScript, SQL
+- **Languages**: Python, C++, C, Rust, TypeScript, SQL
 
 ---
 
@@ -44,8 +44,11 @@ I like correct numbers, robust estimators, and fixing bugs in the libraries ever
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white" alt="SQL"/>
   <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS"/>
+  <img src="https://img.shields.io/badge/GCP-4285F4?logo=googlecloud&logoColor=white" alt="GCP"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch"/>
 </p>
