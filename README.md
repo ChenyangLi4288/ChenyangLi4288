@@ -35,6 +35,8 @@ I like correct numbers, robust estimators, and fixing bugs in the libraries ever
 
 **[CVE Services](https://github.com/CVEProject/cve-services)**: [field projections in `getFilteredCveId`](https://github.com/CVEProject/cve-services/pull/1916) to cut query load
 
+**[Astryx](https://github.com/meta/astryx)** (Meta): [linear-time email autolink matching](https://github.com/meta/astryx/pull/11306) (co-authored), so pasting a long hash or base64 string no longer freezes the editor for seconds
+
 **[llama.cpp](https://github.com/ggml-org/llama.cpp)**: [web UI fix for the streaming reasoning view](https://github.com/ggml-org/llama.cpp/pull/31966)
 
 ---
